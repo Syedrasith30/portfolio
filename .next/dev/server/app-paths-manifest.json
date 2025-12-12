@@ -1,0 +1,8 @@
+{
+  "/certifications/page": "app/certifications/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/journey/page": "app/journey/page.js",
+  "/page": "app/page.js",
+  "/projects/page": "app/projects/page.js",
+  "/skills/page": "app/skills/page.js"
+}
